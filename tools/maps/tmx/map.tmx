@@ -3836,7 +3836,7 @@
   </tile>
   <tile id="8">
    <properties>
-    <property name="type" value="octocat"/>
+    <property name="type" value="squiddog"/>
    </properties>
   </tile>
   <tile id="9">
